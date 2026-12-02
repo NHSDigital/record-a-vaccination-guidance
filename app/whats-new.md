@@ -6,11 +6,11 @@ analytics_key: whats-new
 eleventyExcludeFromCollections: true
 ---
 
-## 2 December 2026
+## 3 December 2026
 
 ### Estimated due date question only asked once
 
-If you record the co-administration of pertussis and RSV for a pregnant patient, we now only ask for the patient's estimated due date once. The system will remember the due date from the first vaccination when you record the second.   
+If you record co-administration of pertussis and RSV vaccinations for a pregnant patient, we now only ask for the patient's estimated due date once. The system will remember the due date from the first vaccination when you record the second.   
 
 <hr class="nhsuk-section-break nhsuk-section-break--m nhsuk-section-break--visible">
 
