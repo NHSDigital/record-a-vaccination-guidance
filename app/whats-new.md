@@ -10,7 +10,7 @@ eleventyExcludeFromCollections: true
 
 ### Estimated due date question only asked once
 
-If you record co-administration of pertussis and RSV vaccinations for a pregnant patient, we now only ask for the patient's estimated due date once. The system will remember the due date from the first vaccination when you record the second. 
+If you record pertussis and RSV vaccinations given at the same time to a pregnant patient, we now only ask for the patient's estimated due date once. The system will remember the due date from the first vaccination when you record the second. 
 
 <hr class="nhsuk-section-break nhsuk-section-break--m nhsuk-section-break--visible">
 
