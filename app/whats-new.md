@@ -6,6 +6,14 @@ analytics_key: whats-new
 eleventyExcludeFromCollections: true
 ---
 
+## 3 December 2026
+
+### Estimated due date question only asked once
+
+If you record pertussis and RSV vaccinations given at the same time to a pregnant patient, we now only ask for the patient's estimated due date once. The system will remember the due date from the first vaccination when you record the second. 
+
+<hr class="nhsuk-section-break nhsuk-section-break--m nhsuk-section-break--visible">
+
 ## 18 November 2026
 
 ### Warning shown if a patient has died
@@ -29,6 +37,7 @@ Any batches that were pending depletion have been reactivated. Batches that were
 ## 19 October 2026
 
 ### Updates to recording the same vaccination for another patient  
+
 You can now change the vaccine product and batch when recording the same vaccination for another patient.
 
 <hr class="nhsuk-section-break nhsuk-section-break--m nhsuk-section-break--visible">
