@@ -10,7 +10,7 @@ eleventyExcludeFromCollections: true
 
 ### Changing the status of invited users
 
-Lead administrators can now change the status of invited users in the **Manage users** section. You will be able to deactivate an invited user or change their permissions.   
+Lead administrators can now change the permissions and vaccinator status of invited users in the **Manage users** section. You can also deactivate an invited user.
 
 <hr class="nhsuk-section-break nhsuk-section-break--m nhsuk-section-break--visible">
 
