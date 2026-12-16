@@ -11,10 +11,7 @@ order: 1
 
 This guide covers the different sections of Record a vaccination (RAVS). 
 
-You can also:
-
-* [watch our training video](/training-video/) for an introduction to using RAVS
-* [join a drop-in session](https://future.nhs.uk/vaccsandscreening/view?objectId=50814992), if you have any questions 
+You can also [watch our training video](/training-video/) for an introduction to using RAVS.
 
 To access the service, go to [NHS Record a vaccination](https://www.ravs.england.nhs.uk).
 
