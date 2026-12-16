@@ -6,7 +6,7 @@ analytics_key: whats-new
 eleventyExcludeFromCollections: true
 ---
 
-## 16 December 2026
+## 17 December 2026
 
 ### Changing the status of invited users
 
