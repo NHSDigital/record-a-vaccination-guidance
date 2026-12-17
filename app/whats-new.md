@@ -6,6 +6,14 @@ analytics_key: whats-new
 eleventyExcludeFromCollections: true
 ---
 
+## 17 December 2026
+
+### Changing the status of invited users
+
+Lead administrators can now change the permissions and vaccinator status of an invited user in the **Manage users** section. You can also deactivate an invited user.
+
+<hr class="nhsuk-section-break nhsuk-section-break--m nhsuk-section-break--visible">
+
 ## 3 December 2026
 
 ### Estimated due date question only asked once
@@ -28,7 +36,7 @@ If you vaccinated the patient before they died, you can still record their vacci
 
 ### Batch depletion option removed
 
-Previously users could deplete a batch in the **Vaccines** section, making it unavailable for future vaccinations. We have removed this option while we develop a better way to deactivate and reactivate batches.
+Previously you could deplete a batch in the **Vaccines** section, making it unavailable for future vaccinations. We have removed this option while we develop a better way to deactivate and reactivate batches.
 
 Any batches that were pending depletion have been reactivated. Batches that were already depleted will remain depleted. 
 
